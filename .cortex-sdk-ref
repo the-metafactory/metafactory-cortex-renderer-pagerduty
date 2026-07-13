@@ -1,0 +1,10 @@
+# Pinned cortex ref the surface-sdk .d.ts is synced from (cortex#1950).
+# Bump to adopt a new SURFACE_SDK_VERSION; see scripts/sync-surface-sdk.ts.
+#
+# Pinned to a durable commit on cortex main (cortex#1894, S12b) carrying the
+# surface-sdk generated .d.ts this bundle compiles against — Renderer,
+# RendererPlugin, RenderTarget, Envelope (SURFACE_SDK_VERSION 1.0.0). The
+# pagerduty inversion (Phase 1) added NO new SDK symbol — the renderer uses
+# only pre-existing SDK exports — so this pins the durable main ref, not the
+# S12b branch HEAD (mirrors metafactory-cortex-adapter-web's no-widening pin).
+be407f8f
